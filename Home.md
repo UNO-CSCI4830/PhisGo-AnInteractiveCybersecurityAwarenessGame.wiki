@@ -5,7 +5,7 @@
 *
 *
 *
-*
+* Keely Lopez
 * Katie Prelerson
 
 ## Meeting Notes
