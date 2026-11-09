@@ -1,10 +1,10 @@
 # PhisGo - An Interactive Cybersecurity Awareness Game
 
 ## Team Members
-*
-*
-*
-* Oghenetejiri Omadevuae
+* Srowyesha
+* Karim
+* Thomas
+* Oghenetejiri Omadevuae (TJ)
 * Keely Lopez
 * Katie Prelerson
 
