@@ -1,12 +1,12 @@
 **After Sprint 1**  
-Highest Priority  
+_Highest Priority_  
 FR3   
 FR13  
 FR4   
 FR5   
 FR10   
 
-Medium priority  
+_Medium priority_  
 FR6   
 FR8   
 FR15   
@@ -14,7 +14,7 @@ FR11
 FR7   
 FR14   
 
-Lowest priority  
+_Lowest priority_  
 FR1   
 FR2   
 FR9     
