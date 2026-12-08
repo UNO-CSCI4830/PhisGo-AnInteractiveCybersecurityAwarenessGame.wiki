@@ -8,6 +8,10 @@
 * Keely Lopez
 * Katie Prelerson
 
+## Supporting Documents
+[[Bug Management Document]]
+[[Product Backlog]]
+
 ## Meeting Notes
 [[09/13/2026]]
 
