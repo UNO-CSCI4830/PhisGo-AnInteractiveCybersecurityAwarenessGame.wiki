@@ -9,7 +9,7 @@
 * Katie Prelerson
 
 ## Supporting Documents
-[[Bug Management Document]]
+[[Bug Management Document]]  
 [[Product Backlog]]
 
 ## Meeting Notes
