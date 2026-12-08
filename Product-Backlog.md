@@ -1,5 +1,5 @@
-#After Sprint 1  
-Highest Priority  
+**After Sprint 1 ** 
+_Highest Priority_  
 FR3   
 FR13  
 FR4   
@@ -20,6 +20,6 @@ FR2
 FR9     
 FR12   
 
-#After Sprint 2  
+**After Sprint 2 ** 
 FR9  
 FR12  
