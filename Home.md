@@ -14,9 +14,9 @@
 
 ## Sprint Plans  
 #Sprint 1  
-[[09/13/2026]]  
-[[09/14/2026]]  
-[[09/20/2026]]  
+[[Meeting #1](https://github.com/UNO-CSCI4830/PhisGo-AnInteractiveCybersecurityAwarenessGame/wiki/Meeting-%231-Plan)]  
+[[Meeting #2](https://github.com/UNO-CSCI4830/PhisGo-AnInteractiveCybersecurityAwarenessGame/wiki/Meeting-%232-Plan)]  
+[[Meeting #3]]  
 [[09/27/2026]]  
 [[10/04/26]]  
 [[10/11/26]]  
